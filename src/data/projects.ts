@@ -73,7 +73,7 @@ export const projectsData: ProjectCardType[] = [
   {
     title: "Event Booking App Project",
     description:
-      "Developed a landing page to present second-hand clothing items and drive user engagement.",
+      "Designed and built an app for creating, joining and managing events, with member roles, chat and admin controls.",
     coverImage: "/images/projects/event_book/cover.png",
     technologies: [
       "Figma",
